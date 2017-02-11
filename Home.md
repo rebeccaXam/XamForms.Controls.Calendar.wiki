@@ -5,8 +5,8 @@ On **iOS** please call ``XamForms.Controls.iOS.Calendar.Init();`` in your ``AppD
 public override bool FinishedLaunching(UIApplication app, NSDictionary options)
 {
         global::Xamarin.Forms.Forms.Init();
-	XamForms.Controls.iOS.Calendar.Init();   // <<<<<!!! Please insert this
-	LoadApplication(new App());
+        XamForms.Controls.iOS.Calendar.Init();   // <<<<<!!! Please insert this
+        LoadApplication(new App());
 
         return base.FinishedLaunching(app, options);
 }
@@ -16,9 +16,9 @@ On **Android** please call ``XamForms.Controls.Droid.Calendar.Init();`` in your 
 ```
 protected override void OnCreate(Bundle bundle)
 {
-        base.OnCreate(bundle);
+	base.OnCreate(bundle);
 
-        global::Xamarin.Forms.Forms.Init(this, bundle);
+	global::Xamarin.Forms.Forms.Init(this, bundle);
 	XamForms.Controls.Droid.Calendar.Init();  // <<<<<!!! Please insert this
 	LoadApplication(new App());
 }
@@ -74,9 +74,10 @@ protected override void OnLaunched(LaunchActivatedEventArgs e)
 **If the number of dates is not correct and do not change when the month is change**
 This is caused by the CalendarButtons not being attached to the CalendarButtonRenderer (platform specific).
 See issues: #2,#6, #10
-1. Please check that you really added the nuget package to the iOS, Android or Windows project.
-1. Please check that the ``XamForms.Controls.Calendar.<Platform>.dll`` is added to your <Platform> project.
-1. Please check if you have called the init methods described above.
-1. If nothing else helps, adding this to your platform projects AssemblyInfo.cs file::
-```[assembly:Xamarin.Forms.Platform.<Platform>.ExportRenderer(typeof(XamForms.Controls.CalendarButton), typeof(XamForms.Controls.<Platform>.CalendarButtonRenderer))]
+* Please check that you really added the nuget package to the iOS, Android or Windows project.
+* Please check that the ``XamForms.Controls.Calendar.<Platform>.dll`` is added to your <Platform> project.
+* Please check if you have called the init methods described above.
+* If nothing else helps, adding this to your platform projects AssemblyInfo.cs file:
+```
+[assembly:Xamarin.Forms.Platform.<Platform>.ExportRenderer(typeof(XamForms.Controls.CalendarButton),typeof(XamForms.Controls.<Platform>.CalendarButtonRenderer))]
 ```
