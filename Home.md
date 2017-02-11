@@ -1,3 +1,7 @@
+#Index
+
+* [Calendar Header and month navigation](https://github.com/rebeccaXam/XamForms.Controls.Calendar/wiki/Calendar-Header-and-month-navigation)
+
 # Getting started
 ### iOS
 On **iOS** please call ``XamForms.Controls.iOS.Calendar.Init();`` in your ``AppDelegate.cs`` of your iOS project:
