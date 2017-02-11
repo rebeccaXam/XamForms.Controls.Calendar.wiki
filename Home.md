@@ -70,6 +70,32 @@ protected override void OnLaunched(LaunchActivatedEventArgs e)
             Window.Current.Activate();
 }
 ```
+### Add Calendar
+Here is a sample:
+```
+new Calendar
+{
+  BorderColor = Color.Gay,
+  BorderWidth = 3,
+  BackgroundColor = Color.Gay,
+  StartDay = DayOfWeek.Sunday,
+  StartDate = DateTime.Now
+}
+```
+
+**XAML:**
+
+First add the xmlns namespace:
+```xml
+xmlns:controls="clr-namespace:XamForms.Controls;assembly=XamForms.Controls.Calendar"
+```
+
+Then add the xaml:
+
+```xml
+<controls:Calendar Padding="10,0,10,0" StartDay="Monday" SelectedBorderWidth="4" DisabledBorderColor="Black">
+```
+
 ### Troubleshoot
 **If the number of dates is not correct and do not change when the month is change**
 This is caused by the CalendarButtons not being attached to the CalendarButtonRenderer (platform specific).
