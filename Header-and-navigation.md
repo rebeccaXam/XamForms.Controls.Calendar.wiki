@@ -1,4 +1,4 @@
-# Calendar Header and month navigation
+# Header and navigation
 
 ![Header](https://raw.githubusercontent.com/rebeccaXam/XamForms.Controls.Calendar/master/images/Header.png)
 
@@ -62,5 +62,23 @@ XAML:
 ```
 <controls:Calendar 
 	TitleLabelTextColor="Purple"
+</controls:Calendar>
+```
+
+### Weekdays
+To show or hide the weekdays use ``WeekdaysShow`` true or false.
+
+To change properties for the weekdays use:
+```
+calendar.WeekdaysFormat = "ddd";
+calendar.WeekdaysFontSize = 18;
+calendar.WeekdaysTextColor = Color.Blue;
+```
+OR in XAML:
+```
+<controls:Calendar 
+	WeekdaysFormat="ddd"
+	WeekdaysFontSize="18"
+	WeekdaysTextColor="Blue"
 </controls:Calendar>
 ```
