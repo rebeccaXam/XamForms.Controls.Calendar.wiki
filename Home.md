@@ -1,6 +1,6 @@
 #Index
 
-* [Calendar Header and month navigation](https://github.com/rebeccaXam/XamForms.Controls.Calendar/wiki/Calendar-Header-and-month-navigation)
+* [Calendar Header and navigation](https://github.com/rebeccaXam/XamForms.Controls.Calendar/wiki/Header-and-navigation)
 
 # Getting started
 ### iOS
