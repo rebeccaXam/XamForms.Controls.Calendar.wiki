@@ -1,8 +1,3 @@
-#Index
-
-* [Calendar Header and navigation](https://github.com/rebeccaXam/XamForms.Controls.Calendar/wiki/Header-and-navigation)
-* [SpecialDates](https://github.com/rebeccaXam/XamForms.Controls.Calendar/wiki/SpecialDates)
-
 # Getting started
 ### iOS
 On **iOS** please call ``XamForms.Controls.iOS.Calendar.Init();`` in your ``AppDelegate.cs`` of your iOS project:
