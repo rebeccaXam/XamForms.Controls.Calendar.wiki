@@ -40,7 +40,7 @@ SpecialDates = new List<SpecialDate>{
 ```
 
 
-In version 1.0.1 you can add a background image in SpecialDates:
+In version 1.1.0 you can add a background image in SpecialDates:
 ```
 calendar.SpecialDates = new List<SpecialDate>{
 	new SpecialDate(DateTime.Now.AddDays(4))
