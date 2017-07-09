@@ -112,3 +112,4 @@ calendar.SpecialDates = new List<SpecialDate>{
 };
 ```
 will result in:
+![patternText]( https://raw.githubusercontent.com/rebeccaXam/XamForms.Controls.Calendar/master/images/patternText.png )
