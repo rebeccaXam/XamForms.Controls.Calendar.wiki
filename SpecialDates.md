@@ -1,5 +1,7 @@
 To highlight or disable certain dates use ``SpecialDates`` property of the calendar.
 
+*Note: Only works in Android and iOS for now*
+
 For example:
 ```
 calendar.SpecialDates = new List<SpecialDate>{
@@ -49,7 +51,64 @@ calendar.SpecialDates = new List<SpecialDate>{
 		BackgroundImage = FileImageSource.FromFile("icon.png") as FileImageSource
 	}
 }
-
-
 ```
-*Note: Only works in Android and iOS for now*
+
+In version 1.1.1 you can add text to the Pattern in SpecialDates:
+```
+var white_row = new Pattern { WidthPercent = 1f, HightPercent = 0.04f, Color = Color.Transparent };
+var white_col = new Pattern { WidthPercent = 0.04f, HightPercent = 1f, Color = Color.Transparent };
+
+
+calendar.SpecialDates = new List<SpecialDate>{
+		new SpecialDate(DateTime.Now.AddDays(3))
+		{
+			BackgroundColor = Color.White,
+			TextColor = Color.Black,
+			Selectable = true,
+			BackgroundPattern = new BackgroundPattern(7)
+		{
+			Pattern = new List<Pattern>
+				{
+				new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Red, Text = "X", TextColor=Color.White, TextSize=11, TextAlign=TextAlign.Middle},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Gold, Text = "Y", TextColor=Color.White, TextSize=11, TextAlign=TextAlign.Middle},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Green, Text = "Z", TextColor=Color.White, TextSize=11, TextAlign=TextAlign.Middle},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Purple,Text = "Q", TextColor=Color.White, TextSize=11, TextAlign=TextAlign.Middle},
+
+					white_row,white_row,white_row,white_row,white_row,white_row,white_row,
+
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Blue},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Chocolate},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Cyan},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Fuchsia},
+
+					white_row,white_row,white_row,white_row,white_row,white_row,white_row,
+
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Crimson},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Aquamarine},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.OrangeRed},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.DarkOrchid},
+
+					white_row,white_row,white_row,white_row,white_row,white_row,white_row,
+
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Black},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.DeepSkyBlue},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.DarkGoldenrod},
+					white_col,
+					new Pattern{ WidthPercent = 0.22f, HightPercent = 0.22f, Color = Color.Firebrick},
+				}
+			}
+		}
+};
+```
+will result in:
